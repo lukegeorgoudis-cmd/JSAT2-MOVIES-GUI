@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>JSAT2 - Part 5 - Movie List UI</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 20px;
+        }
+
+        h1, h2 {
+            margin-bottom: 10px;
+        }
+
+        section {
+            border: 1px solid #ccc;
+            padding: 12px;
+            margin-bottom: 16px;
+        }
+
+        label {
+            display: inline-block;
+            width: 80px;
+        }
+
+        input {
+            margin-bottom: 6px;
+        }
+
+        table {
+            border-collapse: collapse;
+            width: 100%;
+            margin-top: 8px;
+        }
+
+        th, td {
+            border: 1px solid #ccc;
+            padding: 6px 8px;
+            text-align: left;
+        }
+    </style>
+</head>
+<body>
+    <h1>Movie List</h1>
+
+    <!-- Add movie section -->
+    <section id="addMovieSection">
+        <h2>Add movie</h2>
+        <div>
+            <label for="movieIdInput">Movie ID</label>
+            <input type="number" id="movieIdInput">
+        </div>
+        <div>
+            <label for="titleInput">Title</label>
+            <input type="text" id="titleInput">
+        </div>
+        <div>
+            <label for="yearInput">Year</label>
+            <input type="number" id="yearInput">
+        </div>
+        <div>
+            <label for="ratingInput">Rating</label>
+            <input type="number" step="0.1" id="ratingInput">
+        </div>
+        <button id="addMovieButton">Submit</button>
+    </section>
+
+    <!-- Display movie list section -->
+    <section id="displaySection">
+        <h2>Movie list</h2>
+        <table>
+            <thead>
+                <tr>
+                    <th>Movie ID</th>
+                    <th>Title</th>
+                    <th>Year</th>
+                    <th>Rating</th>
+                </tr>
+            </thead>
+            <tbody id="movieTableBody">
+                <!-- rows are rendered here -->
+            </tbody>
+        </table>
+    </section>
+
+    <!-- Search and sort section -->
+    <section id="searchSortSection">
+        <h2>Search and sort</h2>
+
+        <div>
+            <label for="searchIdInput">Search ID</label>
+            <input type="number" id="searchIdInput">
+            <button id="searchIdButton">Search by ID</button>
+        </div>
+
+        <div>
+            <label for="searchTitleInput">Search title</label>
+            <input type="text" id="searchTitleInput">
+            <button id="searchTitleButton">Search by title</button>
+        </div>
+
+        <div style="margin-top: 8px;">
+            <button id="sortTitleAscButton">Sort title A–Z</button>
+            <button id="sortTitleDescButton">Sort title Z–A</button>
+        </div>
+
+        <div id="searchResult" style="margin-top: 10px;"></div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
